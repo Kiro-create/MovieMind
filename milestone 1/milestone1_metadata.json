@@ -1,0 +1,86 @@
+{
+  "dataset_id": "alanvourch/tmdb-movies-daily-updates",
+  "dataset_url": "https://www.kaggle.com/datasets/alanvourch/tmdb-movies-daily-updates",
+  "source_csv": "TMDB_all_movies.csv",
+  "download_date_utc": "2026-11-28",
+  "raw_records": 1279824,
+  "usable_records": 1055950,
+  "working_corpus_records": 9364,
+  "metadata_fields": [
+    "cast",
+    "director",
+    "runtime"
+  ],
+  "metadata_missing_counts": {
+    "cast": 3,
+    "director": 0,
+    "runtime": 0
+  },
+  "metadata_policy": "Preserve names and missing cast/director; require valid runtime >= configured minimum for corpus eligibility",
+  "corpus_selection": "all eligible records, no random sampling",
+  "filters": {
+    "min_votes": 400,
+    "min_arabic_votes": 50,
+    "min_rating": 4.0,
+    "min_runtime_minutes": 40,
+    "min_plot_words": 15,
+    "released_only": true
+  },
+  "filter_audit": [
+    {
+      "stage": "Existing quality filters",
+      "remaining": 1055950,
+      "removed_at_stage": 223874
+    },
+    {
+      "stage": "Minimum votes",
+      "remaining": 9607,
+      "removed_at_stage": 1046343
+    },
+    {
+      "stage": "Minimum rating",
+      "remaining": 9591,
+      "removed_at_stage": 16
+    },
+    {
+      "stage": "Minimum runtime",
+      "remaining": 9469,
+      "removed_at_stage": 122
+    },
+    {
+      "stage": "Minimum raw plot length",
+      "remaining": 9364,
+      "removed_at_stage": 105
+    },
+    {
+      "stage": "Released only",
+      "remaining": 9364,
+      "removed_at_stage": 0
+    },
+    {
+      "stage": "Minimum cleaned plot length",
+      "remaining": 9364,
+      "removed_at_stage": 0
+    }
+  ],
+  "export_columns": [
+    "movie_id",
+    "title",
+    "original_title",
+    "overview_original",
+    "overview_clean",
+    "genres",
+    "original_language",
+    "release_date",
+    "vote_average",
+    "vote_count",
+    "popularity",
+    "cast",
+    "director",
+    "runtime",
+    "dup_overview_flag"
+  ],
+  "min_words": 5,
+  "translation_model": "facebook/nllb-200-distilled-600M",
+  "seed": 42
+}
