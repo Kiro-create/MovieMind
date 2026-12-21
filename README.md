@@ -100,6 +100,8 @@ MovieMind/
 ├── data_cleaned/       # Cleaned datasets
 ├── milestone 1/        # Initial dataset preparation and project work
 ├── milestone 2/        # Advanced NLP and chatbot development
+├── video/              # Demo video
+├── MovieMind_Final_Project_Report.pdf 
 └── README.md
 ```
 
