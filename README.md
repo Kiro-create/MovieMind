@@ -20,6 +20,8 @@
 
 ## 🍿 Overview
 
+Live demo: https://73ffc832431f807ac6.gradio.live/
+
 Finding the right movie should be as simple as describing what you want to watch.
 
 **MovieMind** is an NLP-based conversational movie discovery system that helps users search for movies using natural-language queries in Arabic. Instead of relying exclusively on exact keyword matches, it combines lexical and semantic retrieval techniques to find relevant movies based on their descriptions and metadata.
